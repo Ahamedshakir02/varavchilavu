@@ -7,7 +7,7 @@ service cloud.firestore {
     function isAllowed() {
       return request.auth != null
         && request.auth.token.email in [
-          'ahamedshair02@gmail.com',
+          'ahamedshakir02@gmail.com',
           'mpakareem786@gmail.com'
         ];
     }
