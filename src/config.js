@@ -2,8 +2,8 @@
 // Put your Gmail and your father's Gmail here.
 // NOTE: the real security is in firestore.rules — keep BOTH lists in sync.
 export const ALLOWED_EMAILS = [
-  'your-email@gmail.com',
-  'father-email@gmail.com',
+  'ahamedshakir02@gmail.com',
+  'mpakareem786@gmail.com',
 ];
 
 export const CATEGORIES = [
