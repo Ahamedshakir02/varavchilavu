@@ -4,6 +4,8 @@
 export const ALLOWED_EMAILS = [
   'ahamedshakir02@gmail.com',
   'mpakareem786@gmail.com',
+  'fathimathshahana67@gmail.com',
+  'shakirshahana@gmail.com'
 ];
 
 export const CATEGORIES = [
